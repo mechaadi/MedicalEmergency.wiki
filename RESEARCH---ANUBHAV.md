@@ -1,10 +1,9 @@
 # MEDICAL   EMERGENCIES  
 
-
 1.DEATH RATE DUE TO MEDICAL EMERGENCIES: -
     
                             
-            Today around the world we always come to knew that a man died due to car accident and no help was offered to him. We also hear that train accident which causes lots of distraction and snatch the life of peoples. All is this because of carelessness.
+Today around the world we always come to knew that a man died due to car accident and no help was offered to him. We also hear that train accident which causes lots of distraction and snatch the life of peoples. All is this because of carelessness.
 According to medical negligence – 70% of people died due to miscommunication.
 "Every year, about 5.2 million people die due to human errors in India. Even in the US, the figure is not less than 44,000 to 98,000. It is not lack of medical skill or knowledge of doctors, but that of team coordination and communication during an emergency that lead to medical errors. Around 70% of deaths that occur due to medical negligence can be attributed to human errors," said Dr Rakshay Shetty pediatric intensivist at Rainbow Hospitals, Bengaluru. He, along with a few colleagues, set up the Paediatric Simulation Training and Research Society of India  (PediSTARS) in 2013 to train doctors and other healthcare professionals on the use of simulation technology for better and safer handling of patients.
 27% of deaths in INDIA for want of medical attention.

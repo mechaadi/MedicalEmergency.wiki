@@ -10,6 +10,9 @@ food) meals, and higher energy-density foods.
 
  ● An estimated 31.9 million adults ≥20 years of age have total serum cholesterol levels ≥240 mg/dL, with a prevalence of 13.8%.
 
+***
+
+
 **Notice united states?** This is data about a developed country with complete access to food and best healthcare as in any first world countries. Talking about India there are very fewer facilities if are going to compare these two so (except some metropolitan cities)
 
  Still, the thing is the type of food that we consume in India compared to that in U.S.differs widely. We cook our Indian dishes in lots of fats and oils which are the leading factors of the diseases. 

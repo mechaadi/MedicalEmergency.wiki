@@ -8,7 +8,7 @@ S0S or save our soul feature is embedded in our phones by default but sometimes 
 According to a research 
 ●	  The proportion of youth (≤18 years of age) who report engaging in no regular physical activity is high, and the 
           proportion increases with age.
-●	  The increases in calories consumed during this time period are attributable primarily to greater average 
+●	  The increases in calories consumed during this time period are attributable primarily to the greater average 
           carbohydrate intake, in particular, of starches, refined grains, and sugars. Other specific changes related to 
           increased caloric intake in the United States include larger portion sizes, greater food quantity and calories p 
           Per meal, and increased consumption of sugar-sweetened beverages, snacks, commercially prepared (especially fast  

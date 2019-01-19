@@ -1,5 +1,4 @@
-content
-                            MEDICAL   EMERGENCIES  
+# MEDICAL   EMERGENCIES  
 
 
 1.DEATH RATE DUE TO MEDICAL EMERGENCIES: -
